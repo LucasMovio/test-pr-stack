@@ -1,3 +1,3 @@
 init new.md
 
-commit 2
+commit 2 - updated
